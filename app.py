@@ -59,6 +59,6 @@ if api_key:
               {"role": "assistant", "content": bot_reply}
           )
         except Exception as e:
-          st.error(f възникна грешка: {e})
+          st.error(f"Възникна грешка: {e}")
 else:
   st.info("Моля, въведете вашия Gemini API ключ, за да стартирате чатбота.")
